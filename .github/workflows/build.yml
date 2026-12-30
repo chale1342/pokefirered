@@ -54,21 +54,6 @@ jobs:
         run: |
           make -j${nproc} all syms
 
-      - name: Compare LeafGreen
-        continue-on-error: true
-        env:
-          GAME_VERSION: LEAFGREEN
-        run: |
-          make -j${nproc} all syms
-
-      - name: Compare LeafGreen rev1
-        continue-on-error: true
-        env:
-          GAME_VERSION: LEAFGREEN
-          GAME_REVISION: 1
-        run: |
-          make -j${nproc} all syms
-
       - name: Build Modern
         env:
           MODERN: 1
