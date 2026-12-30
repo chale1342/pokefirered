@@ -5,8 +5,9 @@
 Route24_MapConnectionsList:
 	connection down, -12, MAP_CERULEAN_CITY
 	connection right, 0, MAP_ROUTE25
+	connection left, 0, MAP_MOONVIEW_PATH
 
 Route24_MapConnections:
-	.4byte 2
+	.4byte 3
 	.4byte Route24_MapConnectionsList
 

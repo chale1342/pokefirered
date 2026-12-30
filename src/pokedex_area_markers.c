@@ -137,6 +137,7 @@ static const s8 sAreaMarkers[][4] = {
     [DEX_AREA_ROUTE_23]         = { MARKER_MED_V,     38,   4 },
     [DEX_AREA_ROUTE_24]         = { MARKER_CIRCULAR,  92,   4 },
     [DEX_AREA_ROUTE_25]         = { MARKER_MED_H,     90,  -2 },
+    [DEX_AREA_MOONVIEW_PATH]    = { MARKER_SMALL_H,   81,   2 },
     [DEX_AREA_VIRIDIAN_FOREST]  = { MARKER_CIRCULAR,  51,  20 },
     [DEX_AREA_DIGLETTS_CAVE]    = { MARKER_SMALL_H,   61,  18 },
     [DEX_AREA_MT_MOON]          = { MARKER_CIRCULAR,  72,   8 },

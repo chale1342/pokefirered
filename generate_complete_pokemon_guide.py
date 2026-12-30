@@ -73,6 +73,9 @@ with open('src/data/wild_encounters.json', 'r') as f:
 for group in data['wild_encounter_groups']:
     if 'encounters' in group:
         for encounter in group['encounters']:
+            # FireRed builds never compile the LeafGreen tables
+            if 'LeafGreen' in encounter['base_label']:
+                continue
             map_name = encounter.get('map', 'Unknown').replace('MAP_', '').replace('_', ' ').title()
             
             # Process all encounter types
@@ -133,6 +136,7 @@ SPECIAL_POKEMON = {
     'ZAPDOS': [{'method': 'Legendary', 'location': 'Power Plant', 'details': 'Lv. 50, can only catch one'}],
     'MOLTRES': [{'method': 'Legendary', 'location': 'Mt. Ember (Summit)', 'details': 'Lv. 50, can only catch one'}],
     'MEWTWO': [{'method': 'Legendary', 'location': 'Cerulean Cave (B1F)', 'details': 'Lv. 70, can only catch one, requires defeating Elite Four'}],
+    'MEW': [{'method': 'Legendary', 'location': 'Cerulean Cave (B1F)', 'details': 'Lv. 30, show Professor Oak the other 150 Kanto Pokemon first'}],
     'RAIKOU': [{'method': 'Legendary Roaming', 'location': 'Kanto (Roaming)', 'details': 'Lv. 50, roams after choosing Squirtle, use Repels + Route encounter'}],
     'ENTEI': [{'method': 'Legendary Roaming', 'location': 'Kanto (Roaming)', 'details': 'Lv. 50, roams after choosing Bulbasaur, use Repels + Route encounter'}],
     'SUICUNE': [{'method': 'Legendary Roaming', 'location': 'Kanto (Roaming)', 'details': 'Lv. 50, roams after choosing Charmander, use Repels + Route encounter'}],

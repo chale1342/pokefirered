@@ -2805,3 +2805,23 @@ SevenIsland_TanobyRuins_EventScript_CliffordRematch::
 	trainerbattle_rematch TRAINER_GENTLEMAN_CLIFFORD, SevenIsland_TanobyRuins_Text_CliffordRematchIntro, SevenIsland_TanobyRuins_Text_CliffordDefeat
 	msgbox SevenIsland_TanobyRuins_Text_CliffordPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+MoonviewPath_EventScript_Mabel::
+	trainerbattle_single TRAINER_PICNICKER_MABEL, MoonviewPath_Text_MabelIntro, MoonviewPath_Text_MabelDefeat
+	msgbox MoonviewPath_Text_MabelPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MoonviewPath_EventScript_Otis::
+	trainerbattle_single TRAINER_HIKER_OTIS, MoonviewPath_Text_OtisIntro, MoonviewPath_Text_OtisDefeat
+	msgbox MoonviewPath_Text_OtisPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MoonviewPath_EventScript_Wren::
+	trainerbattle_single TRAINER_BIRD_KEEPER_WREN, MoonviewPath_Text_WrenIntro, MoonviewPath_Text_WrenDefeat
+	msgbox MoonviewPath_Text_WrenPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MoonviewPath_EventScript_Dexter::
+	trainerbattle_single TRAINER_BUG_CATCHER_DEXTER, MoonviewPath_Text_DexterIntro, MoonviewPath_Text_DexterDefeat
+	msgbox MoonviewPath_Text_DexterPostBattle, MSGBOX_AUTOCLOSE
+	end

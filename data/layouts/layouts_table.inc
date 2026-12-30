@@ -387,3 +387,4 @@ gMapLayouts::
 	.4byte TrainerTower_8F_Knockout_Layout
 	.4byte SevenIsland_House_Room1_Layout
 	.4byte OneIsland_KindleRoad_EmberSpa_Layout
+	.4byte MoonviewPath_Layout

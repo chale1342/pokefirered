@@ -18,6 +18,9 @@ pokemon_locations = defaultdict(list)
 for group in data['wild_encounter_groups']:
     if 'encounters' in group:
         for encounter in group['encounters']:
+            # FireRed builds never compile the LeafGreen tables
+            if 'LeafGreen' in encounter['base_label']:
+                continue
             map_name = encounter.get('map', 'Unknown').replace('MAP_', '').replace('_', ' ').title()
             
             # Process land encounters

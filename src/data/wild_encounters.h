@@ -258,7 +258,7 @@ const struct WildPokemon sMtMoonB2F_FireRed_LandMons[] =
     { 11, 11, SPECIES_ZUBAT },
     { 11, 11, SPECIES_ZUBAT },
     { 11, 11, SPECIES_ZUBAT },
-    { 12, 12, SPECIES_CLEFAIRY },
+    { 15, 15, SPECIES_KABUTO },
 };
 
 const struct WildPokemonInfo sMtMoonB2F_FireRed_LandMonsInfo = { 7, sMtMoonB2F_FireRed_LandMons };
@@ -286,7 +286,7 @@ const struct WildPokemon sSSAnneExterior_FireRed_FishingMons[] =
     { 15, 25, SPECIES_SHELLDER },
     { 15, 25, SPECIES_GYARADOS },
     { 25, 35, SPECIES_HORSEA },
-    { 25, 35, SPECIES_PSYDUCK },
+    { 30, 35, SPECIES_STARMIE },
 };
 
 const struct WildPokemonInfo sSSAnneExterior_FireRed_FishingMonsInfo = { 10, sSSAnneExterior_FireRed_FishingMons };
@@ -326,7 +326,7 @@ const struct WildPokemon sVictoryRoad1F_FireRed_LandMons[] =
     { 44, 44, SPECIES_MAROWAK },
     { 44, 44, SPECIES_MACHOKE },
     { 46, 46, SPECIES_MACHOKE },
-    { 46, 46, SPECIES_MAROWAK },
+    { 45, 45, SPECIES_HITMONLEE },
 };
 
 const struct WildPokemonInfo sVictoryRoad1F_FireRed_LandMonsInfo = { 7, sVictoryRoad1F_FireRed_LandMons };
@@ -346,7 +346,7 @@ const struct WildPokemon sVictoryRoad2F_FireRed_LandMons[] =
     { 46, 46, SPECIES_MAROWAK },
     { 46, 46, SPECIES_MACHOKE },
     { 48, 48, SPECIES_MACHOKE },
-    { 48, 48, SPECIES_MAROWAK },
+    { 45, 45, SPECIES_HITMONCHAN },
 };
 
 const struct WildPokemonInfo sVictoryRoad2F_FireRed_LandMonsInfo = { 7, sVictoryRoad2F_FireRed_LandMons };
@@ -385,7 +385,7 @@ const struct WildPokemon sPokemonMansion1F_FireRed_LandMons[] =
     { 32, 32, SPECIES_WEEZING },
     { 32, 32, SPECIES_GROWLITHE },
     { 26, 26, SPECIES_RATTATA },
-    { 32, 32, SPECIES_GROWLITHE },
+    { 34, 34, SPECIES_NINETALES },
     { 26, 26, SPECIES_RATTATA },
 };
 
@@ -646,7 +646,7 @@ const struct WildPokemon sCeruleanCave1F_FireRed_LandMons[] =
     { 55, 55, SPECIES_GOLBAT },
     { 55, 55, SPECIES_WOBBUFFET },
     { 61, 61, SPECIES_PRIMEAPE },
-    { 61, 61, SPECIES_DITTO },
+    { 55, 55, SPECIES_LICKITUNG },
 };
 
 const struct WildPokemonInfo sCeruleanCave1F_FireRed_LandMonsInfo = { 7, sCeruleanCave1F_FireRed_LandMons };
@@ -806,7 +806,7 @@ const struct WildPokemon sRockTunnelB1F_FireRed_LandMons[] =
     { 15, 15, SPECIES_GEODUDE },
     { 15, 15, SPECIES_ONIX },
     { 15, 15, SPECIES_GEODUDE },
-    { 17, 17, SPECIES_ONIX },
+    { 25, 25, SPECIES_AERODACTYL },
 };
 
 const struct WildPokemonInfo sRockTunnelB1F_FireRed_LandMonsInfo = { 7, sRockTunnelB1F_FireRed_LandMons };
@@ -856,7 +856,7 @@ const struct WildPokemon sSeafoamIslandsB1F_FireRed_LandMons[] =
     { 33, 33, SPECIES_GOLDUCK },
     { 26, 26, SPECIES_ZUBAT },
     { 35, 35, SPECIES_GOLDUCK },
-    { 30, 30, SPECIES_GOLBAT },
+    { 30, 30, SPECIES_JYNX },
 };
 
 const struct WildPokemonInfo sSeafoamIslandsB1F_FireRed_LandMonsInfo = { 7, sSeafoamIslandsB1F_FireRed_LandMons };
@@ -966,7 +966,7 @@ const struct WildPokemon sSeafoamIslandsB4F_FireRed_FishingMons[] =
     { 20, 30, SPECIES_HORSEA },
     { 15, 25, SPECIES_GYARADOS },
     { 15, 25, SPECIES_PSYDUCK },
-    { 25, 35, SPECIES_GYARADOS },
+    { 30, 30, SPECIES_OMANYTE },
 };
 
 const struct WildPokemonInfo sSeafoamIslandsB4F_FireRed_FishingMonsInfo = { 20, sSeafoamIslandsB4F_FireRed_FishingMons };
@@ -1386,7 +1386,7 @@ const struct WildPokemon sThreeIslandBerryForest_FireRed_LandMons[] =
     { 37, 37, SPECIES_VENOMOTH },
     { 37, 37, SPECIES_HYPNO },
     { 40, 40, SPECIES_VENOMOTH },
-    { 40, 40, SPECIES_HYPNO },
+    { 38, 38, SPECIES_VICTREEBEL },
 };
 
 const struct WildPokemonInfo sThreeIslandBerryForest_FireRed_LandMonsInfo = { 21, sThreeIslandBerryForest_FireRed_LandMons };
@@ -2789,7 +2789,7 @@ const struct WildPokemon sRoute12_FireRed_LandMons[] =
     { 23, 23, SPECIES_PIDGEY },
     { 28, 28, SPECIES_GLOOM },
     { 23, 23, SPECIES_PIDGEY },
-    { 30, 30, SPECIES_GLOOM },
+    { 25, 25, SPECIES_FARFETCHD },
 };
 
 const struct WildPokemonInfo sRoute12_FireRed_LandMonsInfo = { 21, sRoute12_FireRed_LandMons };
@@ -3289,6 +3289,51 @@ const struct WildPokemon sRoute25_FireRed_FishingMons[] =
 };
 
 const struct WildPokemonInfo sRoute25_FireRed_FishingMonsInfo = { 20, sRoute25_FireRed_FishingMons };
+#endif
+
+#ifdef FIRERED
+const struct WildPokemon sMoonviewPath_FireRed_LandMons[] =
+{
+    { 11, 13, SPECIES_VENONAT },
+    { 11, 13, SPECIES_DODUO },
+    { 12, 14, SPECIES_VULPIX },
+    { 12, 14, SPECIES_GROWLITHE },
+    { 12, 14, SPECIES_MACHOP },
+    { 12, 14, SPECIES_FARFETCHD },
+    { 12, 12, SPECIES_EXEGGCUTE },
+    { 14, 14, SPECIES_EXEGGCUTE },
+    { 12, 12, SPECIES_LICKITUNG },
+    { 14, 14, SPECIES_LICKITUNG },
+    { 13, 13, SPECIES_PINSIR },
+    { 14, 14, SPECIES_PINSIR },
+};
+
+const struct WildPokemonInfo sMoonviewPath_FireRed_LandMonsInfo = { 21, sMoonviewPath_FireRed_LandMons };
+const struct WildPokemon sMoonviewPath_FireRed_WaterMons[] =
+{
+    { 20, 25, SPECIES_PSYDUCK },
+    { 20, 25, SPECIES_SLOWPOKE },
+    { 20, 25, SPECIES_STARYU },
+    { 25, 30, SPECIES_STARYU },
+    { 30, 35, SPECIES_STARYU },
+};
+
+const struct WildPokemonInfo sMoonviewPath_FireRed_WaterMonsInfo = { 2, sMoonviewPath_FireRed_WaterMons };
+const struct WildPokemon sMoonviewPath_FireRed_FishingMons[] =
+{
+    { 5, 10, SPECIES_MAGIKARP },
+    { 10, 12, SPECIES_STARYU },
+    { 10, 15, SPECIES_POLIWAG },
+    { 10, 15, SPECIES_STARYU },
+    { 10, 15, SPECIES_GOLDEEN },
+    { 15, 25, SPECIES_STARYU },
+    { 15, 25, SPECIES_POLIWAG },
+    { 20, 30, SPECIES_POLIWHIRL },
+    { 15, 25, SPECIES_GYARADOS },
+    { 25, 35, SPECIES_STARYU },
+};
+
+const struct WildPokemonInfo sMoonviewPath_FireRed_FishingMonsInfo = { 20, sMoonviewPath_FireRed_FishingMons };
 #endif
 
 #ifdef FIRERED
@@ -7005,6 +7050,51 @@ const struct WildPokemonInfo sRoute25_LeafGreen_FishingMonsInfo = { 20, sRoute25
 #endif
 
 #ifdef LEAFGREEN
+const struct WildPokemon sMoonviewPath_LeafGreen_LandMons[] =
+{
+    { 11, 13, SPECIES_VENONAT },
+    { 11, 13, SPECIES_DODUO },
+    { 12, 14, SPECIES_VULPIX },
+    { 12, 14, SPECIES_GROWLITHE },
+    { 12, 14, SPECIES_MACHOP },
+    { 12, 14, SPECIES_FARFETCHD },
+    { 12, 12, SPECIES_EXEGGCUTE },
+    { 14, 14, SPECIES_EXEGGCUTE },
+    { 12, 12, SPECIES_LICKITUNG },
+    { 14, 14, SPECIES_LICKITUNG },
+    { 13, 13, SPECIES_PINSIR },
+    { 14, 14, SPECIES_PINSIR },
+};
+
+const struct WildPokemonInfo sMoonviewPath_LeafGreen_LandMonsInfo = { 21, sMoonviewPath_LeafGreen_LandMons };
+const struct WildPokemon sMoonviewPath_LeafGreen_WaterMons[] =
+{
+    { 20, 25, SPECIES_PSYDUCK },
+    { 20, 25, SPECIES_SLOWPOKE },
+    { 20, 25, SPECIES_STARYU },
+    { 25, 30, SPECIES_STARYU },
+    { 30, 35, SPECIES_STARYU },
+};
+
+const struct WildPokemonInfo sMoonviewPath_LeafGreen_WaterMonsInfo = { 2, sMoonviewPath_LeafGreen_WaterMons };
+const struct WildPokemon sMoonviewPath_LeafGreen_FishingMons[] =
+{
+    { 5, 10, SPECIES_MAGIKARP },
+    { 10, 12, SPECIES_STARYU },
+    { 10, 15, SPECIES_POLIWAG },
+    { 10, 15, SPECIES_STARYU },
+    { 10, 15, SPECIES_GOLDEEN },
+    { 15, 25, SPECIES_STARYU },
+    { 15, 25, SPECIES_POLIWAG },
+    { 20, 30, SPECIES_POLIWHIRL },
+    { 15, 25, SPECIES_GYARADOS },
+    { 25, 35, SPECIES_STARYU },
+};
+
+const struct WildPokemonInfo sMoonviewPath_LeafGreen_FishingMonsInfo = { 20, sMoonviewPath_LeafGreen_FishingMons };
+#endif
+
+#ifdef LEAFGREEN
 const struct WildPokemon sPalletTown_LeafGreen_WaterMons[] =
 {
     { 5, 10, SPECIES_TENTACOOL },
@@ -8599,6 +8689,16 @@ const struct WildPokemonHeader gWildMonHeaders[] =
 #endif
 #ifdef FIRERED
     {
+        .mapGroup = MAP_GROUP(MAP_MOONVIEW_PATH),
+        .mapNum = MAP_NUM(MAP_MOONVIEW_PATH),
+        .landMonsInfo = &sMoonviewPath_FireRed_LandMonsInfo,
+        .waterMonsInfo = &sMoonviewPath_FireRed_WaterMonsInfo,
+        .rockSmashMonsInfo = NULL,
+        .fishingMonsInfo = &sMoonviewPath_FireRed_FishingMonsInfo,
+    },
+#endif
+#ifdef FIRERED
+    {
         .mapGroup = MAP_GROUP(MAP_PALLET_TOWN),
         .mapNum = MAP_NUM(MAP_PALLET_TOWN),
         .landMonsInfo = NULL,
@@ -9915,6 +10015,16 @@ const struct WildPokemonHeader gWildMonHeaders[] =
         .waterMonsInfo = &sRoute25_LeafGreen_WaterMonsInfo,
         .rockSmashMonsInfo = NULL,
         .fishingMonsInfo = &sRoute25_LeafGreen_FishingMonsInfo,
+    },
+#endif
+#ifdef LEAFGREEN
+    {
+        .mapGroup = MAP_GROUP(MAP_MOONVIEW_PATH),
+        .mapNum = MAP_NUM(MAP_MOONVIEW_PATH),
+        .landMonsInfo = &sMoonviewPath_LeafGreen_LandMonsInfo,
+        .waterMonsInfo = &sMoonviewPath_LeafGreen_WaterMonsInfo,
+        .rockSmashMonsInfo = NULL,
+        .fishingMonsInfo = &sMoonviewPath_LeafGreen_FishingMonsInfo,
     },
 #endif
 #ifdef LEAFGREEN

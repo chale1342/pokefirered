@@ -256,6 +256,7 @@
 	.include "data/maps/SevenIsland_SevaultCanyon_Entrance/events.inc"
 	.include "data/maps/SevenIsland_SevaultCanyon/events.inc"
 	.include "data/maps/SevenIsland_TanobyRuins/events.inc"
+	.include "data/maps/MoonviewPath/events.inc"
 	.include "data/maps/PalletTown_PlayersHouse_1F/events.inc"
 	.include "data/maps/PalletTown_PlayersHouse_2F/events.inc"
 	.include "data/maps/PalletTown_RivalsHouse/events.inc"

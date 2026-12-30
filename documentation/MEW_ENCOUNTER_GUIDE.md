@@ -6,7 +6,7 @@ Mew is now obtainable in Fire Red through a lore-friendly post-game quest that r
 ## How to Unlock Mew
 
 ### Requirements:
-1. **Complete the National Pokédex** - Catch all 150 obtainable Pokémon (excludes Mew)
+1. **Complete the Kanto Pokédex** - Catch the other 150 Kanto Pokémon (the National Pokédex is not needed)
 2. **Show Professor Oak** - Visit Oak's Lab in Pallet Town and show him your completed Pokédex
 3. **Listen to Oak's Story** - He will tell you about the mythical Mew and hint at its location
 
@@ -68,7 +68,7 @@ This implementation keeps the spirit of the original game by:
 
 ## Testing Checklist
 
-- [ ] Complete National Pokédex (catch 150 Pokémon)
+- [ ] Complete Kanto Pokédex (catch 150 Pokémon)
 - [ ] Visit Professor Oak in Pallet Town
 - [ ] Verify Oak gives the Mew hint dialogue
 - [ ] Travel to Cerulean Cave B1F

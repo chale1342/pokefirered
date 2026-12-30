@@ -784,6 +784,13 @@ PalletTown_ProfessorOaksLab_EventScript_RatePokedexOrTryGiveBalls::
 PalletTown_ProfessorOaksLab_EventScript_RatePokedex::
 	call PokedexRating_EventScript_RateInPerson
 	goto_if_set FLAG_OAK_SAW_DEX_COMPLETION, PalletTown_ProfessorOaksLab_EventScript_DexCompleted
+	specialvar VAR_RESULT, HasAllKantoMons
+	goto_if_eq VAR_RESULT, TRUE, PalletTown_ProfessorOaksLab_EventScript_KantoDexCompleted
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_KantoDexCompleted::
+	call_if_unset FLAG_OAK_MENTIONED_MEW, PalletTown_ProfessorOaksLab_EventScript_MentionMew
 	release
 	end
 
