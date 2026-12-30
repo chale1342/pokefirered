@@ -23,6 +23,11 @@
       "map": "MAP_ROUTE25",
       "offset": 0,
       "direction": "right"
+    },
+    {
+      "map": "MAP_MOONVIEW_PATH",
+      "offset": 0,
+      "direction": "left"
     }
   ],
   "object_events": [

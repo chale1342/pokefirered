@@ -10929,3 +10929,55 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
         .species = SPECIES_MUK,
     },
 };
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMabel[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_DODUO,
+    },
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_VULPIX,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerOtis[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_MACHOP,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperWren[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_DODUO,
+    },
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_FARFETCHD,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherDexter[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_VENONAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_PINSIR,
+    },
+};

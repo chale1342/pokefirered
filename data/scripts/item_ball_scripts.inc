@@ -669,3 +669,15 @@ SevenIsland_SevaultCanyon_House_EventScript_ItemLuckyPunch::
 SilphCo_4F_EventScript_ItemTM41::
 	finditem ITEM_TM41
 	end
+
+MoonviewPath_EventScript_ItemSuperPotion::
+	finditem ITEM_SUPER_POTION
+	end
+
+MoonviewPath_EventScript_ItemRevive::
+	finditem ITEM_REVIVE
+	end
+
+MoonviewPath_EventScript_ItemTM27::
+	finditem ITEM_TM27
+	end

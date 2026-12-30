@@ -160,6 +160,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Charizard;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Squirtle;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Wartortle;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Blastoise;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PokeBall;
 
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
@@ -325,4 +326,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_WARTORTLE]                = &gObjectEventGraphicsInfo_Wartortle,
     [OBJ_EVENT_GFX_BLASTOISE]                = &gObjectEventGraphicsInfo_Blastoise,
     [OBJ_EVENT_GFX_VENDING_MACHINE]          = &gObjectEventGraphicsInfo_VendingMachine,
+    [OBJ_EVENT_GFX_POKE_BALL]                = &gObjectEventGraphicsInfo_PokeBall,
 };

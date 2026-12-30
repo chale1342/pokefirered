@@ -101,7 +101,6 @@ release
 end
 
 CeruleanCave_B1F_EventScript_DefeatedMew::
-setflag FLAG_FOUGHT_MEW
 goto EventScript_RemoveStaticMon
 end
 

@@ -136,17 +136,18 @@
 ## 5. Pokemon Availability
 
 ### 5.1 LeafGreen Exclusives Added to FireRed
-- **Version Exclusives Available**: All LeafGreen-exclusive Pokemon added to FireRed wild encounters
+- **Version Exclusives Available**: All Kanto LeafGreen exclusives can be obtained in FireRed. Johto exclusives such as Misdreavus, Marill, and Slowking are not included
 - **Specific Pokemon**:
-  - Slowpoke, Slowbro, Slowking
-  - Staryu, Starmie
-  - Azumarill line
-  - Magmar
-  - Pinsir
-  - Misdreavus
-  - Others
-- **Locations Adjusted**: Placed in lore-appropriate locations
-- **Files**: `src/data/wild_encounters.h`
+  - Sandshrew: Route 4
+  - Vulpix: Route 8, Moonview Path
+  - Ninetales: Pokemon Mansion 1F
+  - Bellsprout: Route 5
+  - Victreebel: Three Island Berry Forest
+  - Slowpoke, Slowbro, Magmar: Route 10
+  - Staryu: Moonview Path
+  - Starmie: S.S. Anne exterior (Super Rod)
+  - Pinsir: Moonview Path, Celadon Game Corner
+- **Files**: `src/data/wild_encounters.json`
 
 ### 5.2 Trade Evolution Fixes
 - **Alternative Evolution Methods**: Trade evolutions can now evolve without trading
@@ -176,9 +177,25 @@
 - **Files**: Map events, NPC scripts
 
 ### 5.6 Missing Pokemon Added
-- **Jynx**: Added to Seafoam Islands B1F to complete gift/trade alternatives
-- **Others**: Various Pokemon made catchable that were previously trade/gift-only
-- **Files**: Wild encounter tables
+- **Wild Alternatives**: Gift, trade, and one-choice Pokemon can also be caught, each at 1%
+  - Kabuto: Mt. Moon B2F
+  - Omanyte: Seafoam Islands B4F (Super Rod)
+  - Aerodactyl: Rock Tunnel B1F
+  - Hitmonlee: Victory Road 1F
+  - Hitmonchan: Victory Road 2F
+  - Jynx: Seafoam Islands B1F
+  - Farfetch'd: Route 12 (10% on Moonview Path)
+  - Lickitung: Cerulean Cave 1F (8% on Moonview Path)
+- **Files**: `src/data/wild_encounters.json`
+
+### 5.7 Moonview Path
+- **New Road**: Runs west from the top of Route 24, past Nugget Bridge. It is a dead end, so it skips no story progress
+- **Grass (Lv 11-14)**: Venonat 20%, Doduo 20%, Vulpix 10%, Growlithe 10%, Machop 10%, Farfetch'd 10%, Exeggcute 10%, Lickitung 8%, Pinsir 2%
+- **Pond**: Staryu on every rod (30% on the Old Rod) and while surfing
+- **Trainers**: Picnicker Mabel, Hiker Otis, Bird Keeper Wren, Bug Catcher Dexter. No Vs. Seeker rematches
+- **Items**: Super Potion, Revive, TM27 (Return)
+- **Region Map Section**: Reuses the unused `MAPSEC_SEVII_ISLE_22` slot so met locations in existing saves stay correct
+- **Files**: `data/maps/MoonviewPath/`, `data/layouts/MoonviewPath/`, `src/data/wild_encounters.json`, `src/region_map.c`
 
 ---
 
@@ -216,7 +233,7 @@
 ## 7. Post-Game Content
 
 ### 7.1 Mew Encounter (Post-Pokédex Reward)
-- **Unlock Condition**: Catch all 150 Pokemon (excludes Mew) and show Oak
+- **Unlock Condition**: Catch all 150 Kanto Pokemon (excludes Mew) and show Oak. The National Pokedex is not needed
 - **Oak's Hint**: Professor Oak tells you about his research in Guyana and hints at Cerulean Cave
 - **Location**: Cerulean Cave B1F, far eastern side (opposite Mewtwo)
 - **Level**: 30

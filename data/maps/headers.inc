@@ -256,6 +256,7 @@
 	.include "data/maps/SevenIsland_SevaultCanyon_Entrance/header.inc"
 	.include "data/maps/SevenIsland_SevaultCanyon/header.inc"
 	.include "data/maps/SevenIsland_TanobyRuins/header.inc"
+	.include "data/maps/MoonviewPath/header.inc"
 	.include "data/maps/PalletTown_PlayersHouse_1F/header.inc"
 	.include "data/maps/PalletTown_PlayersHouse_2F/header.inc"
 	.include "data/maps/PalletTown_RivalsHouse/header.inc"

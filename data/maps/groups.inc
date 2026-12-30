@@ -263,6 +263,7 @@ gMapGroup_TownsAndRoutes::
 	.4byte SevenIsland_SevaultCanyon_Entrance
 	.4byte SevenIsland_SevaultCanyon
 	.4byte SevenIsland_TanobyRuins
+	.4byte MoonviewPath
 
 gMapGroup_IndoorPallet::
 	.4byte PalletTown_PlayersHouse_1F

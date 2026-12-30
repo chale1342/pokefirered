@@ -2,6 +2,28 @@
 
 This project uses semantic versioning.
 
+## Unreleased
+
+### Added
+
+- Added Moonview Path, a new road west of Route 24 past Nugget Bridge:
+  - Wild Venonat, Doduo, Vulpix, Growlithe, Machop, Farfetch'd, Exeggcute,
+    Lickitung, and Pinsir at levels 11 to 14
+  - A pond where Staryu can be hooked with any rod
+  - Four trainers, a Super Potion, a Revive, and TM27 (Return)
+- Added Moonview Path to the region map, the area Pokemon browser, and the
+  Pokedex area map.
+
+### Fixed
+
+- Added 11 wild encounters to FireRed that had only been added to the LeafGreen
+  tables: Kabuto, Omanyte, Aerodactyl, Hitmonlee, Hitmonchan, Jynx, Farfetch'd,
+  Lickitung, Ninetales, Starmie, and Victreebel. All 151 Kanto Pokemon can now
+  be obtained in one save without a second game.
+- Professor Oak now gives the Mew hint once the other 150 Kanto Pokemon are
+  caught. It previously needed the National Pokedex too.
+- Mew now returns to Cerulean Cave if it is knocked out.
+
 ## 3.1.0 - 2026-07-17
 
 ### Added

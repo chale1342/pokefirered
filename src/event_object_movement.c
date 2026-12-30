@@ -7464,22 +7464,8 @@ static u8 LoadFillColorPalette(u16 color, u16 paletteTag, struct Sprite *sprite)
 
 static void ObjectEventSetPokeballGfx(struct ObjectEvent *objEvent)
 {
-    // ponytail: always a plain pokeball; merrp matches the mon's own ball gfx
-    const struct ObjectEventGraphicsInfo *info;
-    u8 i;
-
-    ObjectEventSetGraphicsId(objEvent, OBJ_EVENT_GFX_ITEM_BALL);
-    // SetGraphicsId only points the sprite at the item ball's fixed palette
-    // slot; that palette is only loaded when a map spawns an item ball, so
-    // load it dynamically like FollowerLoadPalette does for the mon
-    info = GetObjectEventGraphicsInfo(objEvent->graphicsId);
-    i = FindObjectEventPaletteIndexByTag(info->paletteTag);
-    if (i != 0xFF)
-        UpdateSpritePalette(&sObjectEventSpritePalettes[i], &gSprites[objEvent->spriteId]);
-    // The sprite still carries the mon's walking animNum, which indexes past
-    // the item ball's single-entry inanimate anim table and cycles garbage
-    // tiles; pin it to the ball's only valid anim
-    StartSpriteAnim(&gSprites[objEvent->spriteId], ANIM_STAY_STILL);
+    // ponytail: animated poke ball like merrp, but one shared gfx for every ball type rather than per-ball graphics
+    ObjectEventSetGraphicsId(objEvent, OBJ_EVENT_GFX_POKE_BALL);
 }
 
 #define sDuration   data[3]
@@ -7545,12 +7531,9 @@ bool8 MovementAction_ExitPokeball_Step1(struct ObjectEvent *objectEvent, struct 
     else if (sprite->sDuration == animStepFrame)
     {
         FollowerSetGraphics(objectEvent, FollowerGraphicsIdToSpecies(sFollowerGraphicsId), sFollowerShiny);
-        // Resume the directional anim that ObjectEventSetPokeballGfx pinned
-        // to the ball's stay-still anim
-        StartSpriteAnim(sprite, (sprite->sSpeedFlip & 1)
-                                ? GetMoveDirectionFastestAnimNum(objectEvent->facingDirection)
-                                : GetJumpSpecialDirectionAnimNum(objectEvent->facingDirection));
         LoadFillColorPalette(RGB_WHITE, OBJ_EVENT_PAL_TAG_WHITE, sprite);
+        // ponytail: upstream only forces the whole-sprite subsprite table on enter, but the exit squish is drawn via the same elevation subsprite tables, so the affine anim needs it here too
+        sprite->subspriteTableNum = 0;
         // Initialize affine animation
         sprite->affineAnims = sAffineAnims_PokeballFollower;
         sprite->oam.affineMode = ST_OAM_AFFINE_NORMAL;
@@ -7606,6 +7589,7 @@ bool8 MovementAction_EnterPokeball_Step1(struct ObjectEvent *objectEvent, struct
     {
         // Set palette to white & start affine
         LoadFillColorPalette(RGB_WHITE, OBJ_EVENT_PAL_TAG_WHITE, sprite);
+        sprite->subspriteTableNum = 0;
         sprite->affineAnims = sAffineAnims_PokeballFollower;
         sprite->oam.affineMode = ST_OAM_AFFINE_NORMAL;
         InitSpriteAffineAnim(sprite);

@@ -6572,3 +6572,21 @@ OneIsland_KindleRoad_EmberSpa_Layout::
 	.byte 2
 	.2byte 0
 
+MoonviewPath_Layout_Border::
+	.incbin "data/layouts/MoonviewPath/border.bin"
+
+MoonviewPath_Layout_Blockdata::
+	.incbin "data/layouts/MoonviewPath/map.bin"
+
+	.align 2
+MoonviewPath_Layout::
+	.4byte 72
+	.4byte 20
+	.4byte MoonviewPath_Layout_Border
+	.4byte MoonviewPath_Layout_Blockdata
+	.4byte gTileset_General
+	.4byte gTileset_CeruleanCity
+	.byte 2
+	.byte 2
+	.2byte 0
+
