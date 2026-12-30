@@ -2,7 +2,7 @@
   "id": "MAP_MOONVIEW_PATH",
   "name": "MoonviewPath",
   "layout": "LAYOUT_MOONVIEW_PATH",
-  "music": "MUS_ROUTE24",
+  "music": "MUS_MOONVIEW_PATH",
   "region_map_section": "MAPSEC_MOONVIEW_PATH",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",

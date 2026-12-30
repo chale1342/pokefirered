@@ -11,6 +11,7 @@ This project uses semantic versioning.
     Lickitung, and Pinsir at levels 11 to 14
   - A pond where Staryu can be hooked with any rod
   - Four trainers, a Super Potion, a Revive, and TM27 (Return)
+  - Its own original music
 - Added Moonview Path to the region map, the area Pokemon browser, and the
   Pokedex area map.
 

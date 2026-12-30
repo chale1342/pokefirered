@@ -194,6 +194,7 @@
 - **Pond**: Staryu on every rod (30% on the Old Rod) and while surfing
 - **Trainers**: Picnicker Mabel, Hiker Otis, Bird Keeper Wren, Bug Catcher Dexter. No Vs. Seeker rematches
 - **Items**: Super Potion, Revive, TM27 (Return)
+- **Music**: Original theme, `sound/songs/midi/mus_moonview_path.mid`
 - **Region Map Section**: Reuses the unused `MAPSEC_SEVII_ISLE_22` slot so met locations in existing saves stay correct
 - **Files**: `data/maps/MoonviewPath/`, `data/layouts/MoonviewPath/`, `src/data/wild_encounters.json`, `src/region_map.c`
 
