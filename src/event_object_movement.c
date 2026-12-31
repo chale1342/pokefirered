@@ -1898,7 +1898,7 @@ static u8 UpdateSpritePalette(const struct SpritePalette *spritePalette, struct 
     return sprite->oam.paletteNum = LoadSpritePalette(spritePalette);
 }
 
-// Load the follower's normal or shiny palette into its reserved OBJ palette
+// Load the follower's normal or shiny palette into its own OBJ palette
 // slot. Uses PatchObjectPalette (fixed slot) rather than the dynamic tag
 // pool, since the latter is shared with field effects (e.g. tall grass) and
 // the follower holding one of those slots for as long as it's on screen
@@ -2719,6 +2719,9 @@ void LoadSpecialObjectReflectionPalette(u16 tag, u8 slot)
 
     sCurrentSpecialObjectPaletteTag = tag;
     PatchObjectPalette(tag, slot);
+    // The follower owns the reflection slot; no special object stands on reflective tiles
+    if (GetFollowerObject() != NULL)
+        return;
     for (i = 0; gSpecialObjectReflectionPaletteSets[i].tag != OBJ_EVENT_PAL_TAG_NONE; i++)
     {
         if (gSpecialObjectReflectionPaletteSets[i].tag == tag)
@@ -4929,7 +4932,42 @@ static bool8 CopyablePlayerMovement_Jump(struct ObjectEvent *objectEvent, struct
     return TRUE;
 }
 
-movement_type_def(MovementType_FollowPlayer, gMovementTypeFuncs_FollowPlayer)
+// Sideways the mon's sprite touches the player's, so draw it this many pixels
+// away. Vertical is left alone: it has a gap, and jumps own y2.
+#define FOLLOWER_SIDE_GAP 4
+
+static u8 MovementType_FollowPlayer_callback(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    return gMovementTypeFuncs_FollowPlayer[sprite->data[1]](objectEvent, sprite);
+}
+
+void MovementType_FollowPlayer(struct Sprite *sprite)
+{
+    struct ObjectEvent *objectEvent = &gObjectEvents[sprite->data[0]];
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    s16 gap = 0;
+
+    UpdateObjectEventCurrentMovement(objectEvent, sprite, MovementType_FollowPlayer_callback);
+
+    // Not facingDirection: it lags a step behind when the player reverses
+    if (objectEvent->currentCoords.y == player->currentCoords.y)
+    {
+        if (objectEvent->currentCoords.x < player->currentCoords.x)
+            gap = -FOLLOWER_SIDE_GAP;
+        else if (objectEvent->currentCoords.x > player->currentCoords.x)
+            gap = FOLLOWER_SIDE_GAP;
+    }
+
+    // Ease 1px per frame so turning corners doesn't pop
+    if (sprite->x2 < gap)
+        sprite->x2++;
+    else if (sprite->x2 > gap)
+        sprite->x2--;
+
+    // The ball opens on the tile the player is still leaving, so they'd cover half of it
+    if (gap != 0 && objectEvent->graphicsId == OBJ_EVENT_GFX_POKE_BALL)
+        sprite->subpriority = gSprites[player->spriteId].subpriority - 1;
+}
 
 // Follower is invisible and rides along on the player's tile
 bool8 MovementType_FollowPlayer_Shadow(struct ObjectEvent *objectEvent, struct Sprite *sprite)
@@ -5001,9 +5039,21 @@ bool8 MovementType_FollowPlayer_Active(struct ObjectEvent *objectEvent, struct S
     return gFollowPlayerMovementFuncs[PlayerGetCopyableMovement()](objectEvent, sprite, GetPlayerMovementDirection(), NULL);
 }
 
+// True if the follower is running but fewer frames into its step than the player
+static bool8 IsFollowerRunningLate(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    struct Sprite *playerSprite = &gSprites[gPlayerAvatar.spriteId];
+
+    return objectEvent->movementActionId >= MOVEMENT_ACTION_WALK_FAST_DOWN
+        && objectEvent->movementActionId <= MOVEMENT_ACTION_WALK_FAST_RIGHT
+        && playerSprite->data[4] == MOVE_SPEED_FAST_1
+        && sprite->data[5] < playerSprite->data[5];
+}
+
 bool8 MovementType_FollowPlayer_Moving(struct ObjectEvent *objectEvent, struct Sprite *sprite)
 {
-    if (ObjectEventExecSingleMovementAction(objectEvent, sprite))
+    if (ObjectEventExecSingleMovementAction(objectEvent, sprite)
+     || (IsFollowerRunningLate(objectEvent, sprite) && ObjectEventExecSingleMovementAction(objectEvent, sprite)))
     {
         objectEvent->singleMovementActive = FALSE;
         objectEvent->facingDirectionLocked = FALSE;
@@ -7561,7 +7611,8 @@ bool8 MovementAction_ExitPokeball_Step0(struct ObjectEvent *objectEvent, struct 
     {
         // If the player is dashing, the pokemon must come out faster
         StartSpriteAnimInDirection(objectEvent, sprite, direction, GetJumpSpecialDirectionAnimNum(direction));
-        sprite->sDuration = 8;
+        // 4 frames longer than a running step, or the ball is gone before it's seen; the follower catches up after
+        sprite->sDuration = 12;
         sprite->sSpeedFlip = 0; // fast speed
     }
     else
