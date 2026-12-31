@@ -24,6 +24,11 @@ This project uses semantic versioning.
 - Professor Oak now gives the Mew hint once the other 150 Kanto Pokemon are
   caught. It previously needed the National Pokedex too.
 - Mew now returns to Cerulean Cave if it is knocked out.
+- The Poke Ball a follower comes out of is no longer hidden behind the player,
+  stays up twice as long while running, and has redrawn opening frames.
+- Followers stand slightly apart from the player when side by side.
+- Followers use their own palette slot instead of one shared with townspeople,
+  and weather tints them like other characters.
 
 ## 3.1.0 - 2026-07-17
 

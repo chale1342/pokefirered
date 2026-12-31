@@ -120,7 +120,7 @@ static const u8 sBasePaletteGammaTypes[32] = {
     GAMMA_NORMAL,
     GAMMA_NORMAL,
     GAMMA_ALT,
-    GAMMA_NORMAL,
+    GAMMA_ALT, // follower, tinted like the other characters
     GAMMA_NORMAL,
     GAMMA_NORMAL,
     GAMMA_NORMAL,

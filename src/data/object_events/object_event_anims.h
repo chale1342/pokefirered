@@ -1219,7 +1219,7 @@ static const union AnimCmd sAnim_ExitPokeballEast[] = {
 
 static const union AnimCmd sAnim_ExitPokeballFastSouth[] = {
     ANIMCMD_FRAME(0, 1),
-    ANIMCMD_FRAME(1, 1),
+    ANIMCMD_FRAME(1, 5),
     ANIMCMD_FRAME(2, 1),
     ANIMCMD_FRAME(3, 1),
     ANIMCMD_FRAME(4, 1),
@@ -1230,7 +1230,7 @@ static const union AnimCmd sAnim_ExitPokeballFastSouth[] = {
 
 static const union AnimCmd sAnim_ExitPokeballFastNorth[] = {
     ANIMCMD_FRAME(0, 1),
-    ANIMCMD_FRAME(1, 1),
+    ANIMCMD_FRAME(1, 5),
     ANIMCMD_FRAME(2, 1),
     ANIMCMD_FRAME(3, 1),
     ANIMCMD_FRAME(4, 1),
@@ -1241,7 +1241,7 @@ static const union AnimCmd sAnim_ExitPokeballFastNorth[] = {
 
 static const union AnimCmd sAnim_ExitPokeballFastWest[] = {
     ANIMCMD_FRAME(0, 1),
-    ANIMCMD_FRAME(1, 1),
+    ANIMCMD_FRAME(1, 5),
     ANIMCMD_FRAME(2, 1),
     ANIMCMD_FRAME(3, 1),
     ANIMCMD_FRAME(4, 1),
@@ -1252,7 +1252,7 @@ static const union AnimCmd sAnim_ExitPokeballFastWest[] = {
 
 static const union AnimCmd sAnim_ExitPokeballFastEast[] = {
     ANIMCMD_FRAME(0, 1, .hFlip = TRUE),
-    ANIMCMD_FRAME(1, 1),
+    ANIMCMD_FRAME(1, 5),
     ANIMCMD_FRAME(2, 1),
     ANIMCMD_FRAME(3, 1),
     ANIMCMD_FRAME(4, 1),
